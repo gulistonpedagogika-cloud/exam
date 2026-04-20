@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sleek-bg: #f8fafc;
+  --color-sleek-sidebar: #ffffff;
+  --color-sleek-primary: #2563eb;
+  --color-sleek-primary-light: #eff6ff;
+  --color-sleek-text-main: #1e293b;
+  --color-sleek-text-muted: #64748b;
+  --color-sleek-border: #e2e8f0;
+  --color-sleek-success: #10b981;
+  --color-sleek-accent: #f59e0b;
+  
+  --font-sleek: "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-sleek-bg text-sleek-text-main font-sleek;
+  }
+}

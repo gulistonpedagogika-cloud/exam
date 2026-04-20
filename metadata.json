@@ -1,0 +1,8 @@
+{
+  "name": "ImtihonAI",
+  "description": "Talabalar imtihon varaqlarini rasmga olib, shu yerga yuklashadi. AI esa varaqdagi yozuvlarni tanib, tahlil qiladi va baholaydi.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
