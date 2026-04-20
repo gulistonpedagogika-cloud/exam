@@ -161,7 +161,7 @@ export default function App() {
           <div className="w-9 h-9 bg-sleek-primary rounded-xl flex items-center justify-center text-white shadow-lg shadow-blue-500/20">
             <GraduationCap size={22} />
           </div>
-          ExamCheck AI
+          GDPI
         </div>
         
         <nav className="space-y-1.5 flex-1">
